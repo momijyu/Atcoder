@@ -2,7 +2,7 @@ n= int(input())
 c= list(map(int,input().split()))
 inf = float("Inf")
 a, b= [inf], [inf]
-cnt = 0
+cnt = inf
 for i in range(1,n):
     if c[i-1] == c[i]:
         cnt += 1
